@@ -48,6 +48,11 @@ footer{margin-top:120px;background:var(--pink);color:#2b0f1b;padding:90px 0 40px
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .r{opacity:1;transform:none}}
 .f1{top:auto;bottom:5%}.f2{bottom:18%}
 @media(max-width:900px){.pic{display:grid;grid-template-columns:1fr 1fr;gap:12px}.pic:before{display:none}.pic img{grid-column:1/-1;box-shadow:12px 12px 0 var(--violet);margin-bottom:14px}.float{position:static;animation:none;box-shadow:none;text-align:center}}
+#clients{padding-top:64px}.brands{display:grid;grid-template-columns:auto 1fr;gap:44px;align-items:center}.big25{text-align:center}.big25 strong{display:block;font:800 clamp(110px,17vw,200px)/.85 "Bricolage Grotesque",system-ui,sans-serif;color:var(--pink)}.big25 span{font:700 22px "Bricolage Grotesque",system-ui,sans-serif}
+.names{display:grid;grid-template-columns:1fr 1fr;gap:14px}.names a{border:2px solid var(--c);border-radius:18px;padding:22px 24px;background:color-mix(in srgb,var(--c) 14%,transparent);transition:transform .2s}.names a:hover{transform:translateY(-4px)}.names b{display:block;font:800 clamp(24px,3.4vw,40px)/1.1 "Bricolage Grotesque",system-ui,sans-serif;color:var(--c)}.names small{font-size:13px;color:var(--mut)}
+.case h3{display:inline-block;font-size:clamp(28px,4vw,42px);background:var(--c);color:#10131b;border-radius:10px;padding:6px 16px;margin:8px 0 14px}
+@media(max-width:900px){.brands{grid-template-columns:1fr;gap:28px}}
+@media(max-width:480px){.names{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -60,8 +65,10 @@ footer{margin-top:120px;background:var(--pink);color:#2b0f1b;padding:90px 0 40px
 <p class="role">Program Manager who turns ambiguity into shipped outcomes.</p>
 <p class="s">5+ years across marketing, operations and cross-functional programs. I find the real problem, get the decision, assign the owners and keep it moving until the number changes.</p>
 <div class="cta"><a class="btn p" href="#work">See the work</a><a class="btn" href="https://github.com/shaillysharma073">GitHub portfolio</a></div></div>
-<div class="pic"><img src="assets/shailly-sharma.jpg" width="640" height="800" alt="Shailly Sharma"><div class="float f1"><strong>~$100K</strong>new-customer revenue</div><div class="float f2"><strong>20+</strong>client brands</div></div>
+<div class="pic"><img src="assets/shailly-sharma.jpg" width="640" height="800" alt="Shailly Sharma"><div class="float f1"><strong>~$100K</strong>new-customer revenue</div><div class="float f2"><strong>25</strong>brands handled</div></div>
 </header>
+
+<section class="w" id="clients" aria-label="Brands"><div class="brands r"><div class="big25"><strong>25</strong><span>brands handled</span></div><div class="names"><a href="#case-parcelpath" style="--c:var(--pink)"><b>ParcelPath</b><small>Customer acquisition</small></a><a href="#case-ruba" style="--c:var(--coral)"><b>Ruba</b><small>Events &amp; affiliate</small></a><a href="#case-one8data" style="--c:var(--aqua)"><b>One8Data</b><small>Product delivery</small></a><a href="#journey" style="--c:var(--violet)"><b>UnikBrushes</b><small>Program management</small></a></div></div></section>
 
 <div class="ticker" aria-hidden="true"><div id="tk"><span>Program delivery</span><span>Stakeholder alignment</span><span>Growth strategy</span><span>Process improvement</span><span>Executive reporting</span><span>AI &amp; automation</span><span>Product coordination</span></div></div>
 
@@ -74,13 +81,13 @@ footer{margin-top:120px;background:var(--pink);color:#2b0f1b;padding:90px 0 40px
 
 <section class="w" id="work"><div class="eye">Selected work</div><h2>Four problems, and what I did about them.</h2>
 
-<article class="case r" style="--c:var(--pink)"><div class="a"><div class="kind">Customer acquisition · UnikBrushes client</div><div class="num">~$100K</div><h3>ParcelPath</h3><p class="what">Revenue contributed by new customers: signed deals and upfront payments.</p>
+<article id="case-parcelpath" class="case r" style="--c:var(--pink)"><div class="a"><div class="kind">Customer acquisition · UnikBrushes client</div><div class="num">~$100K</div><h3>ParcelPath</h3><p class="what">Revenue contributed by new customers: signed deals and upfront payments.</p>
 <dl><dt>Problem</dt><dd>Low traffic, flat-to-declining sales, no clear growth strategy.</dd><dt>My role</dt><dd>Managed the engagement end to end, from board meetings to delivery.</dd></dl><a class="more" href="https://github.com/shaillysharma073/strategy-execution-portfolio/blob/main/case-studies/parcelpath-customer-acquisition.md">Read the full 19-step case →</a></div>
 <div class="b"><ol class="flow"><li>Diagnosed the gap<small>No direct connection with small businesses</small></li><li>Proposed direct outreach<small>Defined who to approach and how</small></li><li>Got board approval<small>Presented gaps, strategy and next steps</small></li><li>Ran weekly Monday reviews<small>Owners, timelines, follow-ups, RICE where useful</small></li></ol>
 <details><summary>What was hard</summary><p>Board members had different priorities. I laid out each option's benefit, risk and effort so the discussion moved from opinion to choice.</p></details>
 <details><summary>What I would do differently</summary><p>Set up an initiative tracker, decision log, success metrics and lead-to-revenue tracking from day one.</p></details></div></article>
 
-<article class="case r" style="--c:var(--coral)"><div class="a"><div class="kind">Events and partnerships · Wellness brand</div><div class="num">30+</div><h3>Ruba</h3><p class="what">Events managed. Selected activations reached up to 6× revenue against investment.</p>
+<article id="case-ruba" class="case r" style="--c:var(--coral)"><div class="a"><div class="kind">Events and partnerships · Wellness brand</div><div class="num">30+</div><h3>Ruba</h3><p class="what">Events managed. Selected activations reached up to 6× revenue against investment.</p>
 <dl><dt>Problem</dt><dd>Very low sales, no social presence, no launch plan.</dd><dt>My role</dt><dd>Ran the event program and launched an affiliate program.</dd></dl><a class="more" href="https://github.com/shaillysharma073/program-management-portfolio/blob/main/case-studies/ruba-event-program.md">Read the case →</a></div>
 <div class="b"><ol class="flow"><li>Plan and sponsorships<small>Which events, on what terms</small></li><li>Sales strategy and creative<small>What we sell and how it looks</small></li><li>On-ground execution<small>Coordinated delivery on the day</small></li><li>Post-event review<small>Performance feeds the next plan</small></li></ol></div></article>
 
@@ -88,7 +95,7 @@ footer{margin-top:120px;background:var(--pink);color:#2b0f1b;padding:90px 0 40px
 <dl><dt>Problem</dt><dd>The store needed more visitors.</dd><dt>My role</dt><dd>Led the growth workstreams and supported website changes.</dd></dl><a class="more" href="https://github.com/shaillysharma073/strategy-execution-portfolio/blob/main/case-studies/ecommerce-traffic-growth.md">Read the case →</a></div>
 <div class="b"><ol class="flow"><li>Search and paid<small>SEO and paid ads</small></li><li>Owned channels<small>Email and newsletters</small></li><li>Reach<small>Content, social, events and promotions</small></li><li>Measure and coordinate<small>Analytics, reporting, team coordination</small></li></ol></div></article>
 
-<article class="case r" style="--c:var(--aqua)"><div class="a"><div class="kind">Product delivery · Product Manager</div><div class="num">27/27</div><h3>One8Data</h3><p class="what">Live tests successful, with about 1-second API response times.</p>
+<article id="case-one8data" class="case r" style="--c:var(--aqua)"><div class="a"><div class="kind">Product delivery · Product Manager</div><div class="num">27/27</div><h3>One8Data</h3><p class="what">Live tests successful, with about 1-second API response times.</p>
 <dl><dt>Product</dt><dd>A no-code way to turn governed data into REST APIs.</dd><dt>My role</dt><dd>Product strategy, requirements, feature planning, development coordination and execution.</dd></dl><a class="more" href="https://github.com/shaillysharma073/program-management-portfolio/blob/main/case-studies/one8data-data-to-api.md">Read the case →</a></div>
 <div class="b"><ol class="flow"><li>Governed data<small>Databricks and Unity Catalog</small></li><li>Query<small>Dynamic SQL and multi-table joins</small></li><li>Instant REST API<small>Generated without writing code</small></li><li>Controlled access<small>Authentication and API keys</small></li></ol></div></article>
 </section>
