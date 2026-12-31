@@ -8,26 +8,26 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0c0e14;--card:#141824;--line:#262c3d;--text:#eef0f6;--mut:#9aa3b8;--lime:#c8f560;--coral:#ff7a59;--violet:#9d8cff;--aqua:#4fd8c4}
+:root{--bg:#0c0e14;--card:#141824;--line:#262c3d;--text:#eef0f6;--mut:#9aa3b8;--pink:#ffb3cf;--coral:#ff7a59;--violet:#9d8cff;--aqua:#4fd8c4}
 *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:80px}
 body{background:var(--bg);color:var(--text);font:16px/1.65 Inter,system-ui,sans-serif;overflow-x:hidden}
 h1,h2,h3,.num,.logo{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.08;letter-spacing:-.02em}
 a{color:inherit;text-decoration:none}.w{max-width:1160px;margin:auto;padding:0 24px}
-#bar{position:fixed;top:0;left:0;height:3px;background:var(--lime);width:0;z-index:20}
+#bar{position:fixed;top:0;left:0;height:3px;background:var(--pink);width:0;z-index:20}
 nav{position:sticky;top:0;z-index:10;background:#0c0e14e6;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-nav .w{display:flex;align-items:center;gap:26px;height:68px}.logo{font-weight:800;font-size:19px;margin-right:auto}.logo i{color:var(--lime);font-style:normal}
+nav .w{display:flex;align-items:center;gap:26px;height:68px}.logo{font-weight:800;font-size:19px;margin-right:auto}.logo i{color:var(--pink);font-style:normal}
 nav a.l{font-size:14px;color:var(--mut)}nav a.l:hover{color:var(--text)}
-.btn{display:inline-block;padding:13px 24px;border-radius:10px;font-weight:600;font-size:15px;border:1px solid var(--line);transition:transform .2s,background .2s}.btn:hover{transform:translateY(-2px);background:var(--card)}.btn.p{background:var(--lime);border-color:var(--lime);color:#12150a}
+.btn{display:inline-block;padding:13px 24px;border-radius:10px;font-weight:600;font-size:15px;border:1px solid var(--line);transition:transform .2s,background .2s}.btn:hover{transform:translateY(-2px);background:var(--card)}.btn.p{background:var(--pink);border-color:var(--pink);color:#2b0f1b}
 .hero{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center;padding-top:72px;padding-bottom:72px}
-.open{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line);border-radius:40px;padding:6px 14px;font-size:13px;color:var(--mut)}.open b{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 4px #c8f56030}
-h1{font-size:clamp(58px,10vw,128px);font-weight:800;margin:22px 0 6px;line-height:.92}h1 span{color:var(--lime);display:block}
+.open{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line);border-radius:40px;padding:6px 14px;font-size:13px;color:var(--mut)}.open b{width:8px;height:8px;border-radius:50%;background:var(--pink);box-shadow:0 0 0 4px #ffb3cf30}
+h1{font-size:clamp(58px,10vw,128px);font-weight:800;margin:22px 0 6px;line-height:.92}h1 span{color:var(--pink);display:block}
 .role{font-size:clamp(19px,2.3vw,26px);font-weight:500;margin:22px 0 10px}.hero p.s{color:var(--mut);max-width:560px;font-size:17px;margin-bottom:30px}.cta{display:flex;gap:12px;flex-wrap:wrap}
 .pic{position:relative;max-width:380px;width:100%;justify-self:center}.pic:before{content:"";position:absolute;inset:26px -22px -22px 26px;background:var(--violet);border-radius:200px 200px 22px 22px}
 .pic img{position:relative;display:block;width:100%;height:auto;border-radius:200px 200px 22px 22px}
 .float{position:absolute;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 16px;font-size:12px;color:var(--mut);box-shadow:0 14px 40px #0008;animation:f 6s ease-in-out infinite}.float strong{display:block;font:800 24px "Bricolage Grotesque",sans-serif;color:var(--text)}
 .f1{left:-44px;top:38%}.f2{right:-30px;bottom:12%;animation-delay:-3s}@keyframes f{50%{transform:translateY(-10px)}}
 .ticker{border-block:1px solid var(--line);overflow:hidden;white-space:nowrap;padding:16px 0;color:var(--mut)}.ticker div{display:inline-block;animation:t 34s linear infinite}.ticker span{margin:0 24px;font:500 19px "Bricolage Grotesque",sans-serif}.ticker span:before{content:"✦";color:var(--coral);margin-right:48px;font-size:13px}@keyframes t{to{transform:translateX(-50%)}}
-section{padding:100px 0 0}.eye{color:var(--lime);font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}h2{font-size:clamp(34px,5vw,60px);font-weight:800;margin:10px 0 36px;max-width:780px}
+section{padding:100px 0 0}.eye{color:var(--pink);font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}h2{font-size:clamp(34px,5vw,60px);font-weight:800;margin:10px 0 36px;max-width:780px}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.stat{border-radius:18px;padding:26px 22px;color:#10131b}.stat .num{font-size:clamp(40px,5vw,62px);font-weight:800;display:block}.stat p{font-size:14px;font-weight:500;line-height:1.45;margin-top:8px}
 .case{display:grid;grid-template-columns:1fr 1fr;background:var(--card);border:1px solid var(--line);border-radius:24px;margin-bottom:22px;overflow:hidden}
 .case .a{padding:40px}.case .b{padding:40px;border-left:1px solid var(--line);background:#10131d;display:flex;flex-direction:column;justify-content:center}
@@ -36,13 +36,13 @@ dt{font-size:12px;font-weight:600;color:var(--c);text-transform:uppercase;letter
 .flow{list-style:none;counter-reset:n}.flow li{counter-increment:n;position:relative;padding:0 0 18px 46px;font-size:15px}.flow li:before{content:counter(n);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--c);color:var(--c);display:grid;place-items:center;font-size:12px;font-weight:600}.flow li:not(:last-child):after{content:"";position:absolute;left:14px;top:30px;bottom:2px;width:1px;background:var(--line)}.flow small{display:block;color:var(--mut)}
 details{border-top:1px solid var(--line);margin-top:22px;padding-top:14px}summary{cursor:pointer;font-weight:600;font-size:14px;list-style:none}summary:after{content:" +";color:var(--c)}details[open] summary:after{content:" −"}details p{color:var(--mut);font-size:14px;margin-top:10px}
 .more{margin-top:20px;font-weight:600;font-size:14px;color:var(--c)}.more:hover{text-decoration:underline}
-.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.tabs button{background:none;color:var(--mut);border:1px solid var(--line);border-radius:40px;padding:10px 18px;font:600 14px Inter,sans-serif;cursor:pointer}.tabs button[aria-selected=true]{background:var(--lime);border-color:var(--lime);color:#12150a}
-.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:34px;display:grid;grid-template-columns:1fr 1fr;gap:34px}.panel h3{font-size:30px;margin-bottom:12px}.panel p{color:var(--mut)}.panel ul{list-style:none}.panel li{padding:11px 0;border-bottom:1px solid var(--line);font-size:15px}.panel li:before{content:"→";color:var(--lime);margin-right:12px}.js .panel[hidden]{display:none}.panel+.panel{margin-top:12px}.js .panel+.panel{margin-top:0}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.tabs button{background:none;color:var(--mut);border:1px solid var(--line);border-radius:40px;padding:10px 18px;font:600 14px Inter,sans-serif;cursor:pointer}.tabs button[aria-selected=true]{background:var(--pink);border-color:var(--pink);color:#2b0f1b}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:34px;display:grid;grid-template-columns:1fr 1fr;gap:34px}.panel h3{font-size:30px;margin-bottom:12px}.panel p{color:var(--mut)}.panel ul{list-style:none}.panel li{padding:11px 0;border-bottom:1px solid var(--line);font-size:15px}.panel li:before{content:"→";color:var(--pink);margin-right:12px}.js .panel[hidden]{display:none}.panel+.panel{margin-top:12px}.js .panel+.panel{margin-top:0}
 .bento{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}.tile{grid-column:span 2;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px;transition:border-color .2s,transform .2s}.tile:hover{transform:translateY(-4px);border-color:var(--mut)}.tile.big{grid-column:span 3}.tile h3{font-size:22px;margin-bottom:10px}.tile p{color:var(--mut);font-size:14px}.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:18px}.chips span{font-size:12px;border:1px solid var(--line);border-radius:30px;padding:5px 11px;color:#cfd4e2}
 .journey{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.stop{border-top:3px solid var(--c);padding-top:20px}.stop time{font-size:13px;color:var(--mut)}.stop h3{font-size:22px;margin:8px 0 4px}.stop b{display:block;font-size:14px;color:var(--c);margin-bottom:10px}.stop p{font-size:14px;color:var(--mut)}
 .certs{margin-top:34px;display:flex;flex-wrap:wrap;gap:10px}.certs span{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:13px}
-.lib a{display:grid;grid-template-columns:1fr 1.4fr auto;gap:20px;align-items:center;padding:24px 4px;border-bottom:1px solid var(--line);transition:padding .2s,color .2s}.lib a:hover{padding-left:18px;color:var(--lime)}.lib h3{font-size:22px}.lib p{color:var(--mut);font-size:14px}
-footer{margin-top:120px;background:var(--lime);color:#12150a;padding:90px 0 40px}footer h2{max-width:860px}footer .btn{background:#12150a;color:var(--lime);border-color:#12150a}footer small{display:block;margin-top:60px;border-top:1px solid #12150a33;padding-top:20px}
+.lib a{display:grid;grid-template-columns:1fr 1.4fr auto;gap:20px;align-items:center;padding:24px 4px;border-bottom:1px solid var(--line);transition:padding .2s,color .2s}.lib a:hover{padding-left:18px;color:var(--pink)}.lib h3{font-size:22px}.lib p{color:var(--mut);font-size:14px}
+footer{margin-top:120px;background:var(--pink);color:#2b0f1b;padding:90px 0 40px}footer h2{max-width:860px}footer .btn{background:#2b0f1b;color:var(--pink);border-color:#2b0f1b}footer small{display:block;margin-top:60px;border-top:1px solid #2b0f1b33;padding-top:20px}
 .js .r{opacity:0;transform:translateY(24px);transition:.7s ease}.js .r.in{opacity:1;transform:none}
 @media(max-width:900px){nav a.l{display:none}.hero,.case,.panel{grid-template-columns:1fr}.case .b{border-left:0;border-top:1px solid var(--line)}.stats{grid-template-columns:1fr 1fr}.tile,.tile.big{grid-column:span 6}.journey{grid-template-columns:1fr}.lib a{grid-template-columns:1fr auto}.lib p{display:none}.f1{left:-6px}.f2{right:-6px}.pic{max-width:300px}.case .a,.case .b,.panel{padding:26px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .r{opacity:1;transform:none}}
@@ -64,7 +64,7 @@ footer{margin-top:120px;background:var(--lime);color:#12150a;padding:90px 0 40px
 <div class="ticker" aria-hidden="true"><div id="tk"><span>Program delivery</span><span>Stakeholder alignment</span><span>Growth strategy</span><span>Process improvement</span><span>Executive reporting</span><span>AI &amp; automation</span><span>Product coordination</span></div></div>
 
 <section class="w"><div class="stats">
-<div class="stat r" style="background:var(--lime)"><span class="num">~$<span data-n="100">100</span>K</span><p>revenue contributed by new customer acquisition</p></div>
+<div class="stat r" style="background:var(--pink)"><span class="num">~$<span data-n="100">100</span>K</span><p>revenue contributed by new customer acquisition</p></div>
 <div class="stat r" style="background:var(--coral)"><span class="num"><span data-n="30">30</span>+</span><p>events managed, selected ones up to 6× revenue against investment</p></div>
 <div class="stat r" style="background:var(--violet)"><span class="num"><span data-n="250">250</span>%+</span><p>growth in WooCommerce sessions for an e-commerce client</p></div>
 <div class="stat r" style="background:var(--aqua)"><span class="num"><span data-n="27">27</span>/27</span><p>live tests passed on a data-to-API product</p></div>
@@ -72,7 +72,7 @@ footer{margin-top:120px;background:var(--lime);color:#12150a;padding:90px 0 40px
 
 <section class="w" id="work"><div class="eye">Selected work</div><h2>Four problems, and what I did about them.</h2>
 
-<article class="case r" style="--c:var(--lime)"><div class="a"><div class="kind">Customer acquisition · UnikBrushes client</div><div class="num">~$100K</div><h3>ParcelPath</h3><p class="what">Revenue contributed by new customers: signed deals and upfront payments.</p>
+<article class="case r" style="--c:var(--pink)"><div class="a"><div class="kind">Customer acquisition · UnikBrushes client</div><div class="num">~$100K</div><h3>ParcelPath</h3><p class="what">Revenue contributed by new customers: signed deals and upfront payments.</p>
 <dl><dt>Problem</dt><dd>Low traffic, flat-to-declining sales, no clear growth strategy.</dd><dt>My role</dt><dd>Managed the engagement end to end, from board meetings to delivery.</dd></dl><a class="more" href="https://github.com/shaillysharma073/strategy-execution-portfolio/blob/main/case-studies/parcelpath-customer-acquisition.md">Read the full 19-step case →</a></div>
 <div class="b"><ol class="flow"><li>Diagnosed the gap<small>No direct connection with small businesses</small></li><li>Proposed direct outreach<small>Defined who to approach and how</small></li><li>Got board approval<small>Presented gaps, strategy and next steps</small></li><li>Ran weekly Monday reviews<small>Owners, timelines, follow-ups, RICE where useful</small></li></ol>
 <details><summary>What was hard</summary><p>Board members had different priorities. I laid out each option's benefit, risk and effort so the discussion moved from opinion to choice.</p></details>
@@ -109,7 +109,7 @@ footer{margin-top:120px;background:var(--lime);color:#12150a;padding:90px 0 40px
 
 <section class="w" id="journey"><div class="eye">Journey</div><h2>From running operations to running programs.</h2><div class="journey">
 <div class="stop r" style="--c:var(--violet)"><time>May 2021 – Dec 2025</time><h3>Head of Marketing &amp; Operations</h3><b>National Journal for Legal Research and Innovative Ideas</b><p>Owned marketing and operations; coordinated with Supreme Court and High Court judges, advocates and legal professionals.</p></div>
-<div class="stop r" style="--c:var(--lime)"><time>Dec 2025 – Present</time><h3>Program Manager</h3><b>UnikBrushes</b><p>Portfolio of 20+ client brands: priorities, KPI dashboards, delivery and growth.</p></div>
+<div class="stop r" style="--c:var(--pink)"><time>Dec 2025 – Present</time><h3>Program Manager</h3><b>UnikBrushes</b><p>Portfolio of 20+ client brands: priorities, KPI dashboards, delivery and growth.</p></div>
 <div class="stop r" style="--c:var(--aqua)"><time>May – Dec 2026</time><h3>Product Manager</h3><b>One8Data</b><p>Led a data-to-API product from scratch through execution.</p></div></div>
 <div class="certs"><span>B.Sc. (Hons) Medical Biotechnology, Amity University · Grade A</span><span>Senior Entrepreneur Leader, Innovation &amp; Entrepreneur Cell</span><span>Project Management Fundamentals · IBM</span><span>Atlassian Credentialed: JSM Fundamentals with AI</span><span>Fundamentals of Predictive Project Management</span><span>English · Hindi · Spanish</span></div></section>
 
